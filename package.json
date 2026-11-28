@@ -1,0 +1,40 @@
+{
+  "name": "cabinfit-fit-engine",
+  "version": "0.1.0",
+  "description": "Check packed bag dimensions against per-edge and linear airline limits.",
+  "license": "MIT",
+  "homepage": "https://github.com/mehmethamzaozer/cabinfit-fit-engine#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mehmethamzaozer/cabinfit-fit-engine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mehmethamzaozer/cabinfit-fit-engine/issues"
+  },
+  "keywords": [
+    "baggage",
+    "carry-on",
+    "dimensions",
+    "travel"
+  ],
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "vitest": "4.1.9"
+  }
+}
